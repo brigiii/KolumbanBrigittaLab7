@@ -4,6 +4,8 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using SQLite;
+using KolumbanBrigittaLab7.Models;
+
 namespace KolumbanBrigittaLab7.Models
 {
     public class ShopList
