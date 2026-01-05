@@ -5,6 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using SQLite;
 using KolumbanBrigittaLab7.Models;
+using SQLiteNetExtensions.Attributes;
 
 namespace KolumbanBrigittaLab7.Models
 {
@@ -15,5 +16,7 @@ namespace KolumbanBrigittaLab7.Models
         [MaxLength(250), Unique]
         public string Description { get; set; }
         public DateTime Date { get; set; }
+        [ForeignKey(typeof(Shop))]
+        public int ShopID { get; set; }
     }
 }

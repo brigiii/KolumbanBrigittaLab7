@@ -1,4 +1,5 @@
 ﻿using KolumbanBrigittaLab7.Data;
+using Plugin.LocalNotification;
 
 namespace KolumbanBrigittaLab7
 {
@@ -27,5 +28,7 @@ namespace KolumbanBrigittaLab7
         {
             return new Window(new AppShell());
         }
+
+
     }
 }
